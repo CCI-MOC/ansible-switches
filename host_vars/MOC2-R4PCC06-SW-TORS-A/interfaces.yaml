@@ -15,7 +15,9 @@ interfaces:
     untagged: 226
   Ethernet1/1/3:
     enabled: true
-    description: "MOC-R4PCC06U01-N03-A"
+    description: "MOC-R4PCC06U01-N03-A Compliant Prod Tang"
+    portmode: "access"
+    untagged: 227
   Ethernet1/1/4:
     enabled: true
     description: "MOC-R4PCC06U01-N04-A"
