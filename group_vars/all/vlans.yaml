@@ -161,16 +161,16 @@ vlans:
       - moc
       - moc2
   - id: 226
-    name: COMPLIANT-PROD-INFRA
-    description: Compliant Prod Infra Cluster
+    name: SE-PROD-HUB
+    description: SE Prod Hub Cluster
     subnet4: "10.20.32.0/23"
     fabrics:
       - moc
       - moc2
       - mocsecdata
   - id: 227
-    name: COMPLIANT-PROD-TANG
-    description: Compliant Prod Tang
+    name: SE-PROD-TANG
+    description: SE Prod Tang
     subnet4: "10.20.34.0/23"
     fabrics:
       - moc
@@ -1859,8 +1859,8 @@ vlans:
       - moc2
       - mocsecdata
   - id: 2323
-    name: PureStorage-COMPLIANT-PROD-INFRA
-    description: PureStorage COMPLIANT-PROD-INFRA 14
+    name: PureStorage-SE-PROD-HUB
+    description: PureStorage SE-PROD-HUB 14
     subnet4: "10.9.17.0/24"
     fabrics:
       - moc
