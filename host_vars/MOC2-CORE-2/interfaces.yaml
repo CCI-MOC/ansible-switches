@@ -60,7 +60,7 @@ interfaces:
       type: "quad"
       speed: "25G"
   swp6s0:
-    description: "R440-U18-2 Compliant Prod Infra Control 1"
+    description: "R440-U18-2 SE Prod Hub Control 1"
     state: "up"
     speed: "10G"
     autoneg: false
@@ -70,7 +70,7 @@ interfaces:
       edgeport: true
       bpduguard: true
   swp6s1:
-    description: "R440-U19-2 Compliant Prod Infra Control 2"
+    description: "R440-U19-2 SE Prod Hub Control 2"
     state: "up"
     speed: "10G"
     autoneg: false
@@ -80,7 +80,7 @@ interfaces:
       edgeport: true
       bpduguard: true
   swp6s2:
-    description: "R440-U20-2 Compliant Prod Infra Control 3"
+    description: "R440-U20-2 SE Prod Hub Control 3"
     state: "up"
     speed: "10G"
     autoneg: false
