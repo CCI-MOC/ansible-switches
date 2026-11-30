@@ -168,6 +168,14 @@ vlans:
       - moc
       - moc2
       - mocsecdata
+  - id: 227
+    name: COMPLIANT-PROD-TANG
+    description: Compliant Prod Tang
+    subnet4: "10.20.34.0/23"
+    fabrics:
+      - moc
+      - moc2
+      - mocsecdata
   - id: 240
     name: JONATHAN-NAT
     description: "NAT net for Jonathan student environment"
