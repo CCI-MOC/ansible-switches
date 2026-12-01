@@ -203,6 +203,7 @@ interfaces:
     untagged: 911
     tagged:
       - 225
+      - 227
       - 916
     stp:
       edgeport: true
