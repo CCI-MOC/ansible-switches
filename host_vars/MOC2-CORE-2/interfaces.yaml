@@ -51,10 +51,15 @@ interfaces:
       edgeport: true
       bpduguard: true
   swp5s3:
-    description: "R440-U17-2"
-    state: "down"
+    description: "R440-U17-2 SE Core Control 1"
+    state: "up"
     speed: "10G"
     autoneg: false
+    portmode: "access"
+    untagged: 2324
+    stp:
+      edgeport: true
+      bpduguard: true
   swp6:
     fanout:
       type: "quad"
@@ -90,19 +95,29 @@ interfaces:
       edgeport: true
       bpduguard: true
   swp6s3:
-    description: "R440-U21-2"
-    state: "down"
+    description: "R440-U21-2 SE Core Control 2"
+    state: "up"
     speed: "10G"
     autoneg: false
+    portmode: "access"
+    untagged: 2324
+    stp:
+      edgeport: true
+      bpduguard: true
   swp7:
     fanout:
       type: "quad"
       speed: "25G"
   swp7s0:
-    description: "R440-U36-2"
-    state: "down"
+    description: "R440-U36-2 SE Core Control 3"
+    state: "up"
     speed: "10G"
     autoneg: false
+    portmode: "access"
+    untagged: 2324
+    stp:
+      edgeport: true
+      bpduguard: true
   swp7s1:
     description: "R740-U37-2"
     state: "down"
@@ -206,7 +221,7 @@ interfaces:
       - 916:917
       - 930
       - 2304:2307
-      - 2310:2323
+      - 2310:2324
     lacp-rate: "fast"
     lacp-members-active:
       - "swp3"
@@ -250,7 +265,7 @@ interfaces:
     untagged: 2304
     tagged:
       - 2305:2307
-      - 2310:2323
+      - 2310:2324
     lacp-members-active:
       - "swp25"
       - "swp26"
