@@ -70,13 +70,25 @@ interfaces:
   swp28:
     state: "down"
   swp29:
-    state: "down"
+    description: "R740-U41 MGMT"
+    state: "up"
+    portmode: "access"
+    untagged: 912
   swp30:
-    state: "down"
+    description: "R740-U39 MGMT"
+    state: "up"
+    portmode: "access"
+    untagged: 912
   swp31:
-    state: "down"
+    description: "R740-U37 MGMT"
+    state: "up"
+    portmode: "access"
+    untagged: 912
   swp32:
-    state: "down"
+    description: "R440-U36 MGMT"
+    state: "up"
+    portmode: "access"
+    untagged: 912
   swp33:
     description: "R440-U14 MGMT"
     state: "up"
