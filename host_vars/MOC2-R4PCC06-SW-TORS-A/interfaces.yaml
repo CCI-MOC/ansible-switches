@@ -32,13 +32,19 @@ interfaces:
     untagged: 226
   Ethernet1/2/2:
     enabled: true
-    description: "MOC-R4PCC06U03-N02-A"
+    description: "MOC-R4PCC06U03-N02-A Compliant Dev Infra Worker 1"
+    portmode: "access"
+    untagged: 219
   Ethernet1/2/3:
     enabled: true
-    description: "MOC-R4PCC06U03-N03-A"
+    description: "MOC-R4PCC06U03-N03-A Compliant Dev Infra Worker 2"
+    portmode: "access"
+    untagged: 219
   Ethernet1/2/4:
     enabled: true
-    description: "MOC-R4PCC06U03-N04-A"
+    description: "MOC-R4PCC06U03-N04-A Compliant Dev Infra Worker 3"
+    portmode: "access"
+    untagged: 219
   Ethernet1/3:
     fanout:
       type: "quad"
