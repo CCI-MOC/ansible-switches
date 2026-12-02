@@ -95,7 +95,29 @@ interfaces:
     speed: "10G"
     autoneg: false
   swp7:
+    fanout:
+      type: "quad"
+      speed: "25G"
+  swp7s0:
+    description: "R440-U36-1"
     state: "down"
+    speed: "10G"
+    autoneg: false
+  swp7s1:
+    description: "R740-U37-1"
+    state: "down"
+    speed: "10G"
+    autoneg: false
+  swp7s2:
+    description: "R740-U39-1"
+    state: "down"
+    speed: "10G"
+    autoneg: false
+  swp7s3:
+    description: "R740-U41-1"
+    state: "down"
+    speed: "10G"
+    autoneg: false
   swp8:
     state: "down"
   swp9:
