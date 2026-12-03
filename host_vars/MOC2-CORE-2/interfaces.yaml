@@ -51,12 +51,12 @@ interfaces:
       edgeport: true
       bpduguard: true
   swp5s3:
-    description: "R440-U17-2 SE Core Control 1"
+    description: "R440-U17-1 SE Core Control 1"
     state: "up"
     speed: "10G"
     autoneg: false
     portmode: "access"
-    untagged: 2324
+    untagged: 227
     stp:
       edgeport: true
       bpduguard: true
@@ -109,12 +109,12 @@ interfaces:
       type: "quad"
       speed: "25G"
   swp7s0:
-    description: "R440-U36-2 SE Core Control 3"
+    description: "R440-U36-1 SE Core Control 3"
     state: "up"
     speed: "10G"
     autoneg: false
     portmode: "access"
-    untagged: 2324
+    untagged: 227
     stp:
       edgeport: true
       bpduguard: true
