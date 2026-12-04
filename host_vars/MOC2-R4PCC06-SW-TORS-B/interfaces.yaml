@@ -119,7 +119,9 @@ interfaces:
       speed: "10g"
   Ethernet1/7/1:
     enabled: true
-    description: "MOC-R4PCC06U13-N01-B"
+    description: "MOC-R4PCC06U13-N01-B Compliant Dev Workload0 Worker 2"
+    portmode: "access"
+    untagged: 2318
   Ethernet1/7/2:
     enabled: true
     description: "MOC-R4PCC06U13-N02-B"
