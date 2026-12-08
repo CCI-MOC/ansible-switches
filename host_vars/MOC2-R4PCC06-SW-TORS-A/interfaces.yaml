@@ -59,7 +59,9 @@ interfaces:
     description: "MOC-R4PCC06U05-N02-A"
   Ethernet1/3/3:
     enabled: true
-    description: "MOC-R4PCC06U05-N03-A"
+    description: "MOC-R4PCC06U05-N03-A SE Staging Workload0 Worker 1"
+    portmode: "access"
+    untagged: 228
   Ethernet1/3/4:
     enabled: true
     description: "MOC-R4PCC06U05-N04-A"
@@ -77,7 +79,9 @@ interfaces:
     description: "MOC-R4PCC06U07-N02-A"
   Ethernet1/4/3:
     enabled: true
-    description: "MOC-R4PCC06U07-N03-A"
+    description: "MOC-R4PCC06U07-N03-A SE Staging Workload0 Worker 2"
+    portmode: "access"
+    untagged: 228
   Ethernet1/4/4:
     enabled: true
     description: "MOC-R4PCC06U07-N04-A"
