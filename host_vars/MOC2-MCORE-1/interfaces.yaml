@@ -18,13 +18,39 @@ interfaces:
       bpduguard: true
       edgeport: true
   swp3:
-    state: "down"
+    description: "MOC2-RT-1 MGMT"
+    state: "up"
+    speed: "auto"
+    portmode: "access"
+    untagged: 200
+    stp:
+      bpduguard: true
+      edgeport: true
   swp4:
-    state: "down"
+    description: "MOC2-RT-2 MGMT"
+    state: "up"
+    portmode: "access"
+    untagged: 200
+    stp:
+      bpduguard: true
+      edgeport: true
   swp5:
-    state: "down"
+    description: "MOC2-VPN-1 MGMT"
+    state: "up"
+    speed: "auto"
+    portmode: "access"
+    untagged: 200
+    stp:
+      bpduguard: true
+      edgeport: true
   swp6:
-    state: "down"
+    description: "MOC2-VPN-2 MGMT"
+    state: "up"
+    portmode: "access"
+    untagged: 200
+    stp:
+      bpduguard: true
+      edgeport: true
   swp7:
     state: "down"
   swp8:
@@ -134,37 +160,13 @@ interfaces:
   swp42:
     state: "down"
   swp43:
-    description: "MOC2-RT-2 MGMT"
-    state: "up"
-    portmode: "access"
-    untagged: 930
-    stp:
-      edgeport: true
-      disabled: true
+    state: "down"
   swp44:
-    description: "MOC2-RT-1 MGMT"
-    state: "up"
-    portmode: "access"
-    untagged: 930
-    stp:
-      edgeport: true
-      disabled: true
+    state: "down"
   swp45:
-    description: "MOC2-VPN-2 MGMT"
-    state: "up"
-    portmode: "access"
-    untagged: 930
-    stp:
-      edgeport: true
-      disabled: true
+    state: "down"
   swp46:
-    description: "MOC2-VPN-1 MGMT"
-    state: "up"
-    portmode: "access"
-    untagged: 930
-    stp:
-      edgeport: true
-      disabled: true
+    state: "down"
   swp47:
     description: "MOC2-FW-2 MGMT"
     state: "up"
