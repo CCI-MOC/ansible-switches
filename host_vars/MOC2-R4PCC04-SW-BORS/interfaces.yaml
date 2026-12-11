@@ -3,16 +3,13 @@ interfaces:
     fanout:
       type: "quad"
   swp1s0:
-    description: "MOC-R4PCC04U38"
     state: "down"
   swp1s1:
     description: "MOC-R4PCC04U37"
     state: "down"
   swp1s2:
-    description: "MOC-R4PCC04U36"
     state: "down"
   swp1s3:
-    description: "MOC-R4PCC04U35"
     state: "down"
   swp2:
     fanout:
@@ -27,22 +24,18 @@ interfaces:
     description: "MOC-R4PCC04U30"
     state: "down"
   swp2s3:
-    description: "MOC-R4PCC04U29"
     state: "down"
   swp3:
     fanout:
       type: "quad"
   swp3s0:
-    description: "MOC-R4PCC04U26"
     state: "down"
   swp3s1:
     description: "MOC-R4PCC04U25"
     state: "down"
   swp3s2:
-    description: "MOC-R4PCC04U24"
     state: "down"
   swp3s3:
-    description: "MOC-R4PCC04U23"
     state: "down"
   swp4:
     fanout:
@@ -51,13 +44,11 @@ interfaces:
     description: "MOC-R4PCC04U18"
     state: "down"
   swp4s1:
-    description: "MOC-R4PCC04U17"
     state: "down"
   swp4s2:
     description: "MOC-R4PCC04U16"
     state: "down"
   swp4s3:
-    description: "MOC-R4PCC04U15"
     state: "down"
   swp5:
     fanout:
@@ -79,23 +70,12 @@ interfaces:
       type: "quad"
   swp6s0:
     description: "MOC-R4PCC04U06"
-    state: "up"
-    portmode: "access"
-    untagged: 204
-    stp:
-      edgeport: true
-      disabled: true
+    state: "down"
   swp6s1:
-    description: "MOC-R4PCC04U05"
     state: "down"
   swp6s2:
     description: "MOC-R4PCC04U04"
-    state: "up"
-    portmode: "access"
-    untagged: 204
-    stp:
-      edgeport: true
-      disabled: true
+    state: "down"
   swp6s3:
     description: "MOC-R4PCC04U03"
     state: "down"
