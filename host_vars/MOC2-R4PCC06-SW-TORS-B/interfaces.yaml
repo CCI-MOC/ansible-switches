@@ -23,9 +23,7 @@ interfaces:
       speed: "10g"
   Ethernet1/2/1:
     enabled: true
-    description: "MOC-R4PCC06U03-N01-B SE Prod Hub Worker 2"
-    portmode: "access"
-    untagged: 2323
+    description: "MOC-R4PCC06U03-N01-B"
   Ethernet1/2/2:
     enabled: true
     description: "MOC-R4PCC06U03-N02-B Compliant Dev Infra Worker 1"
@@ -110,7 +108,9 @@ interfaces:
     untagged: 2318
   Ethernet1/6/2:
     enabled: true
-    description: "MOC-R4PCC06U11-N02-B"
+    description: "MOC-R4PCC06U11-N02-B SE Prod Hub Worker 2"
+    portmode: "access"
+    untagged: 2323
   Ethernet1/6/3:
     enabled: true
     description: "MOC-R4PCC06U11-N03-B"
