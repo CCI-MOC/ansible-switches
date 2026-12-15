@@ -141,7 +141,11 @@ interfaces:
       speed: "10g"
   Ethernet1/8/1:
     enabled: true
-    description: "MOC-R4PCC06U15-N01-B"
+    description: "MOC-R4PCC06U15-N01-B SE Prod Workload0 Worker 1"
+    portmode: "hybrid"
+    untagged: 2326
+    tagged:
+      - 2327
   Ethernet1/8/2:
     enabled: true
     description: "MOC-R4PCC06U15-N02-B"
@@ -157,7 +161,11 @@ interfaces:
       speed: "10g"
   Ethernet1/9/1:
     enabled: true
-    description: "MOC-R4PCC06U17-N01-B"
+    description: "MOC-R4PCC06U17-N01-B SE Prod Workload0 Worker 2"
+    portmode: "hybrid"
+    untagged: 2326
+    tagged:
+      - 2327
   Ethernet1/9/2:
     enabled: true
     description: "MOC-R4PCC06U17-N02-B"
