@@ -19,10 +19,20 @@ interfaces:
     state: "down"
   swp2s1:
     description: "MOC-R4PCC04U31"
-    state: "down"
+    state: "up"
+    portmode: "access"
+    untagged: 204
+    stp:
+      edgeport: true
+      disabled: true
   swp2s2:
     description: "MOC-R4PCC04U30"
-    state: "down"
+    state: "up"
+    portmode: "access"
+    untagged: 204
+    stp:
+      edgeport: true
+      disabled: true
   swp2s3:
     state: "down"
   swp3:
@@ -32,7 +42,12 @@ interfaces:
     state: "down"
   swp3s1:
     description: "MOC-R4PCC04U25"
-    state: "down"
+    state: "up"
+    portmode: "access"
+    untagged: 204
+    stp:
+      edgeport: true
+      disabled: true
   swp3s2:
     state: "down"
   swp3s3:
@@ -42,7 +57,12 @@ interfaces:
       type: "quad"
   swp4s0:
     description: "MOC-R4PCC04U18"
-    state: "down"
+    state: "up"
+    portmode: "access"
+    untagged: 204
+    stp:
+      edgeport: true
+      disabled: true
   swp4s1:
     state: "down"
   swp4s2:
@@ -61,7 +81,12 @@ interfaces:
     state: "down"
   swp5s2:
     description: "MOC-R4PCC04U10"
-    state: "down"
+    state: "up"
+    portmode: "access"
+    untagged: 204
+    stp:
+      edgeport: true
+      disabled: true
   swp5s3:
     description: "MOC-R4PCC04U09"
     state: "down"
@@ -70,12 +95,22 @@ interfaces:
       type: "quad"
   swp6s0:
     description: "MOC-R4PCC04U06"
-    state: "down"
+    state: "up"
+    portmode: "access"
+    untagged: 204
+    stp:
+      edgeport: true
+      disabled: true
   swp6s1:
     state: "down"
   swp6s2:
     description: "MOC-R4PCC04U04"
-    state: "down"
+    state: "up"
+    portmode: "access"
+    untagged: 204
+    stp:
+      edgeport: true
+      disabled: true
   swp6s3:
     description: "MOC-R4PCC04U03"
     state: "down"
