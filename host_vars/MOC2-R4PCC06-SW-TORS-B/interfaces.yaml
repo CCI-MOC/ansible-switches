@@ -144,7 +144,9 @@ interfaces:
     description: "MOC-R4PCC06U15-N01-B SE Prod Workload0 Worker 1"
     portmode: "hybrid"
     untagged: 2326
+    # NX-OS drops the native VLAN unless it is also in the allowed list
     tagged:
+      - 2326
       - 2327
   Ethernet1/8/2:
     enabled: true
@@ -164,7 +166,9 @@ interfaces:
     description: "MOC-R4PCC06U17-N01-B SE Prod Workload0 Worker 2"
     portmode: "hybrid"
     untagged: 2326
+    # NX-OS drops the native VLAN unless it is also in the allowed list
     tagged:
+      - 2326
       - 2327
   Ethernet1/9/2:
     enabled: true
