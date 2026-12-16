@@ -105,7 +105,12 @@ interfaces:
       type: "quad"
   swp6s0:
     description: "MOC-R4PCC02U06"
-    state: "down"
+    state: "up"
+    portmode: "access"
+    untagged: 204
+    stp:
+      edgeport: true
+      disabled: true
   swp6s1:
     description: "MOC-R4PCC02U05"
     state: "up"
@@ -116,7 +121,12 @@ interfaces:
       disabled: true
   swp6s2:
     description: "MOC-R4PCC02U04"
-    state: "down"
+    state: "up"
+    portmode: "access"
+    untagged: 204
+    stp:
+      edgeport: true
+      disabled: true
   swp6s3:
     state: "down"
   swp7:
