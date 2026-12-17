@@ -188,7 +188,9 @@ interfaces:
     description: "MOC-R4PCC06U19-N01-B"
   Ethernet1/10/2:
     enabled: true
-    description: "MOC-R4PCC06U19-N02-B"
+    description: "MOC-R4PCC06U19-N02-B Compliant Dev Infra test worker"
+    portmode: "access"
+    untagged: 2317
   Ethernet1/10/3:
     enabled: true
     description: "MOC-R4PCC06U19-N03-B"
