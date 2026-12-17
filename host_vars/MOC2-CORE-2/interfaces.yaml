@@ -1,16 +1,10 @@
 interfaces:
   swp1:
-    fanout:
-      type: "dual"
-      speed: "100G"
-  swp1s0:
     description: "MOC2-RT-1 Port 10"
     state: "up"
-  swp1s1:
+  swp2:
     description: "MOC2-RT-2 Port 10"
     state: "up"
-  swp2:
-    state: "down"
   swp3:
     description: "MOC-CORE-2 Port 21 (TEMP MOC1 UPLINK)"
     state: "up"
@@ -205,8 +199,8 @@ interfaces:
     tagged: "all"
     lacp-rate: "fast"
     lacp-members-active:
-      - "swp1s0"
-      - "swp1s1"
+      - "swp1"
+      - "swp2"
     mlag: "bond1"
   bond2:
     description: "MOC-CORE Uplink (TEMP MOC1 UPLINK)"
