@@ -181,7 +181,9 @@ interfaces:
       speed: "10g"
   Ethernet1/10/1:
     enabled: true
-    description: "MOC-R4PCC06U19-N01-A"
+    description: "MOC-R4PCC06U19-N01-A Compliant Dev Workload0 test node"
+    portmode: "access"
+    untagged: 220
   Ethernet1/10/2:
     enabled: true
     description: "MOC-R4PCC06U19-N02-A"
