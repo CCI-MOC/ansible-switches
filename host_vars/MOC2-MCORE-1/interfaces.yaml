@@ -22,7 +22,7 @@ interfaces:
     state: "up"
     speed: "auto"
     portmode: "access"
-    untagged: 200
+    untagged: 930
     stp:
       bpduguard: true
       edgeport: true
@@ -30,7 +30,7 @@ interfaces:
     description: "MOC2-RT-2 MGMT"
     state: "up"
     portmode: "access"
-    untagged: 200
+    untagged: 930
     stp:
       bpduguard: true
       edgeport: true
@@ -39,7 +39,7 @@ interfaces:
     state: "up"
     speed: "auto"
     portmode: "access"
-    untagged: 200
+    untagged: 930
     stp:
       bpduguard: true
       edgeport: true
@@ -47,7 +47,7 @@ interfaces:
     description: "MOC2-VPN-2 MGMT"
     state: "up"
     portmode: "access"
-    untagged: 200
+    untagged: 930
     stp:
       bpduguard: true
       edgeport: true
