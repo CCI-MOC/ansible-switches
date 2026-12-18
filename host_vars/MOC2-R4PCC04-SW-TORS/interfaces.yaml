@@ -136,7 +136,7 @@ interfaces:
     description: "MOC-R4PCC04U16-1"
     state: "up"
     portmode: "access"
-    untagged: 216
+    untagged: 230
     stp:
       edgeport: true
       disabled: true
@@ -144,7 +144,7 @@ interfaces:
     description: "MOC-R4PCC04U16-2"
     state: "up"
     portmode: "access"
-    untagged: 2313
+    untagged: 231
     stp:
       edgeport: true
       disabled: true
@@ -162,7 +162,7 @@ interfaces:
     description: "MOC-R4PCC04U12-1"
     state: "up"
     portmode: "access"
-    untagged: 216
+    untagged: 230
     stp:
       edgeport: true
       disabled: true
@@ -170,7 +170,7 @@ interfaces:
     description: "MOC-R4PCC04U12-2"
     state: "up"
     portmode: "access"
-    untagged: 2313
+    untagged: 231
     stp:
       edgeport: true
       disabled: true
@@ -181,7 +181,7 @@ interfaces:
     description: "MOC-R4PCC04U11-1"
     state: "up"
     portmode: "access"
-    untagged: 216
+    untagged: 230
     stp:
       edgeport: true
       disabled: true
@@ -189,7 +189,7 @@ interfaces:
     description: "MOC-R4PCC04U11-2"
     state: "up"
     portmode: "access"
-    untagged: 2313
+    untagged: 231
     stp:
       edgeport: true
       disabled: true
@@ -209,7 +209,7 @@ interfaces:
     description: "MOC-R4PCC04U09-1"
     state: "up"
     portmode: "access"
-    untagged: 216
+    untagged: 230
     stp:
       edgeport: true
       disabled: true
@@ -217,7 +217,7 @@ interfaces:
     description: "MOC-R4PCC04U09-2"
     state: "up"
     portmode: "access"
-    untagged: 2313
+    untagged: 231
     stp:
       edgeport: true
       disabled: true
@@ -226,10 +226,20 @@ interfaces:
       type: "dual"
   swp21s0:
     description: "MOC-R4PCC04U06-1"
-    state: "down"
+    state: "up"
+    portmode: "access"
+    untagged: 230
+    stp:
+      edgeport: true
+      disabled: true
   swp21s1:
     description: "MOC-R4PCC04U06-2"
-    state: "down"
+    state: "up"
+    portmode: "access"
+    untagged: 231
+    stp:
+      edgeport: true
+      disabled: true
   swp22:
     fanout:
       type: "dual"
@@ -242,10 +252,20 @@ interfaces:
       type: "dual"
   swp23s0:
     description: "MOC-R4PCC04U04-1"
-    state: "down"
+    state: "up"
+    portmode: "access"
+    untagged: 230
+    stp:
+      edgeport: true
+      disabled: true
   swp23s1:
     description: "MOC-R4PCC04U04-2"
-    state: "down"
+    state: "up"
+    portmode: "access"
+    untagged: 231
+    stp:
+      edgeport: true
+      disabled: true
   swp24:
     fanout:
       type: "dual"
@@ -375,10 +395,20 @@ interfaces:
       type: "dual"
   swp39s0:
     description: "MOC-R4PCC04U16-3"
-    state: "down"
+    state: "up"
+    portmode: "access"
+    untagged: 232
+    stp:
+      edgeport: true
+      disabled: true
   swp39s1:
     description: "MOC-R4PCC04U16-4"
-    state: "down"
+    state: "up"
+    portmode: "access"
+    untagged: 233
+    stp:
+      edgeport: true
+      disabled: true
   swp40:
     fanout:
       type: "dual"
@@ -391,19 +421,39 @@ interfaces:
       type: "dual"
   swp41s0:
     description: "MOC-R4PCC04U12-3"
-    state: "down"
+    state: "up"
+    portmode: "access"
+    untagged: 232
+    stp:
+      edgeport: true
+      disabled: true
   swp41s1:
     description: "MOC-R4PCC04U12-4"
-    state: "down"
+    state: "up"
+    portmode: "access"
+    untagged: 233
+    stp:
+      edgeport: true
+      disabled: true
   swp42:
     fanout:
       type: "dual"
   swp42s0:
     description: "MOC-R4PCC04U11-3"
-    state: "down"
+    state: "up"
+    portmode: "access"
+    untagged: 232
+    stp:
+      edgeport: true
+      disabled: true
   swp42s1:
     description: "MOC-R4PCC04U11-4"
-    state: "down"
+    state: "up"
+    portmode: "access"
+    untagged: 233
+    stp:
+      edgeport: true
+      disabled: true
   swp43:
     fanout:
       type: "dual"
@@ -418,19 +468,39 @@ interfaces:
       type: "dual"
   swp44s0:
     description: "MOC-R4PCC04U09-3"
-    state: "down"
+    state: "up"
+    portmode: "access"
+    untagged: 232
+    stp:
+      edgeport: true
+      disabled: true
   swp44s1:
     description: "MOC-R4PCC04U09-4"
-    state: "down"
+    state: "up"
+    portmode: "access"
+    untagged: 233
+    stp:
+      edgeport: true
+      disabled: true
   swp45:
     fanout:
       type: "dual"
   swp45s0:
     description: "MOC-R4PCC04U06-3"
-    state: "down"
+    state: "up"
+    portmode: "access"
+    untagged: 232
+    stp:
+      edgeport: true
+      disabled: true
   swp45s1:
     description: "MOC-R4PCC04U06-4"
-    state: "down"
+    state: "up"
+    portmode: "access"
+    untagged: 233
+    stp:
+      edgeport: true
+      disabled: true
   swp46:
     fanout:
       type: "dual"
@@ -443,10 +513,20 @@ interfaces:
       type: "dual"
   swp47s0:
     description: "MOC-R4PCC04U04-3"
-    state: "down"
+    state: "up"
+    portmode: "access"
+    untagged: 232
+    stp:
+      edgeport: true
+      disabled: true
   swp47s1:
     description: "MOC-R4PCC04U04-4"
-    state: "down"
+    state: "up"
+    portmode: "access"
+    untagged: 233
+    stp:
+      edgeport: true
+      disabled: true
   swp48:
     fanout:
       type: "dual"
