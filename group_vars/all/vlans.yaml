@@ -192,6 +192,30 @@ vlans:
       - moc
       - moc2
       - mocsecdata
+  - id: 230
+    name: OAC-PROD-WORKLOAD0-RDMA-1
+    description: OAC Prod Workload0 RDMA 1
+    subnet4: "10.20.40.0/24"
+    fabrics:
+      - moc2
+  - id: 231
+    name: OAC-PROD-WORKLOAD0-RDMA-2
+    description: OAC Prod Workload0 RDMA 2
+    subnet4: "10.20.41.0/24"
+    fabrics:
+      - moc2
+  - id: 232
+    name: OAC-PROD-WORKLOAD0-RDMA-3
+    description: OAC Prod Workload0 RDMA 3
+    subnet4: "10.20.42.0/24"
+    fabrics:
+      - moc2
+  - id: 233
+    name: OAC-PROD-WORKLOAD0-RDMA-4
+    description: OAC Prod Workload0 RDMA 4
+    subnet4: "10.20.43.0/24"
+    fabrics:
+      - moc2
   - id: 240
     name: JONATHAN-NAT
     description: "NAT net for Jonathan student environment"

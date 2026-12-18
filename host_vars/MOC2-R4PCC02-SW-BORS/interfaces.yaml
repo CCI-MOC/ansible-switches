@@ -21,10 +21,24 @@ interfaces:
     state: "down"
   swp2s1:
     description: "MOC-R4PCC02U31"
-    state: "down"
+    state: "up"
+    portmode: "hybrid"
+    untagged: 216
+    tagged:
+      - 2313
+    stp:
+      edgeport: true
+      disabled: true
   swp2s2:
     description: "MOC-R4PCC02U30"
-    state: "down"
+    state: "up"
+    portmode: "hybrid"
+    untagged: 216
+    tagged:
+      - 2313
+    stp:
+      edgeport: true
+      disabled: true
   swp2s3:
     state: "down"
   swp3:
